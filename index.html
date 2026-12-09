@@ -1,0 +1,1608 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Baliana | Photographer &amp; Documentary Filmmaker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sandstone: '#FAF7F2',
+            alabasterWarm: '#F2ECE1',
+            forestEmerald: '#16302B',
+            forestDeep: '#0F221E',
+            terracotta: '#C85A32',
+            terracottaDark: '#A84622',
+            ochre: '#B68938',
+            charcoalInk: '#1A1816',
+            mutedUmber: '#5C584F',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-sandstone">
+
+  <!-- 1. STICKY TOP NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-sandstone/90 backdrop-blur-md border-b border-charcoalInk/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Left Monogram Mark -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <span class="w-9 h-9 rounded-xl bg-forestEmerald text-sandstone flex items-center justify-center font-mono text-xs font-bold tracking-wider group-hover:bg-terracotta transition-colors">
+          PB
+        </span>
+        <span class="font-mono text-xs sm:text-sm font-bold tracking-[0.14em] text-charcoalInk">
+          PB <span class="text-terracotta mx-1">//</span> PATIENT BALIANA
+        </span>
+      </a>
+
+      <!-- Center Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-[0.16em] text-mutedUmber">
+        <a href="#about" class="hover:text-terracotta transition-colors">About</a>
+        <a href="#honors" class="hover:text-terracotta transition-colors">2026 Honors</a>
+        <a href="#work" class="hover:text-terracotta transition-colors">My Work</a>
+        <a href="#contact" class="hover:text-terracotta transition-colors">Get In Touch</a>
+      </nav>
+
+      <!-- Right Terracotta CTA -->
+      <div class="hidden md:flex items-center">
+        <a href="#contact" class="px-5 py-2.5 rounded-full bg-terracotta text-sandstone hover:bg-terracottaDark transition-all font-mono text-xs font-bold uppercase tracking-[0.12em] shadow-md shadow-terracotta/20">
+          Book a Project
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="md:hidden p-2.5 rounded-xl border border-charcoalInk/15 text-charcoalInk hover:bg-alabasterWarm transition-colors">
+        <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-alabasterWarm border-b border-charcoalInk/10 px-6 py-5 space-y-3">
+      <a href="#about" class="mobile-link block py-2 font-mono text-xs uppercase tracking-widest text-charcoalInk hover:text-terracotta">About</a>
+      <a href="#honors" class="mobile-link block py-2 font-mono text-xs uppercase tracking-widest text-charcoalInk hover:text-terracotta">2026 Honors</a>
+      <a href="#work" class="mobile-link block py-2 font-mono text-xs uppercase tracking-widest text-charcoalInk hover:text-terracotta">My Work</a>
+      <a href="#contact" class="mobile-link block py-2 font-mono text-xs uppercase tracking-widest text-charcoalInk hover:text-terracotta">Get In Touch</a>
+      <div class="pt-2">
+        <a href="#contact" class="mobile-link block w-full text-center py-3 rounded-full bg-terracotta text-sandstone font-mono text-xs font-bold uppercase tracking-widest">
+          Book a Project
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. SPLIT-SCREEN EDITORIAL MAGAZINE COVER & STORY RIBBON HERO -->
+    <section class="paper-texture border-b border-charcoalInk/15 pt-10 pb-14 sm:pt-14 sm:pb-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Column (55% -> 7 of 12 cols): Editorial Masthead & Mission -->
+          <div class="lg:col-span-7 space-y-7 reveal">
+            <!-- Masthead Badge -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-alabasterWarm border border-charcoalInk/15 font-mono text-[11px] uppercase tracking-[0.18em] text-forestEmerald font-bold">
+              <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+              <span>VISUAL ARCHIVE &bull; KENYA &amp; DRC</span>
+            </div>
+
+            <!-- Display Serif Headline -->
+            <h1 class="font-serif text-5xl sm:text-6xl xl:text-[72px] font-semibold text-charcoalInk leading-[1.03] tracking-tight">
+              Stories Told With <span class="italic font-normal text-terracotta">Honesty</span>, <span class="italic font-normal text-forestEmerald">Dignity</span> &amp; Light.
+            </h1>
+
+            <!-- Concise Mission Lead -->
+            <p class="text-base sm:text-lg text-mutedUmber leading-relaxed max-w-2xl">
+              I am <strong class="font-semibold text-charcoalInk">Patient Baliana</strong>, a Congolese photographer and documentary filmmaker based in Kenya—preserving cultural identity and documenting overlooked human experiences across refugee communities with authenticity and respect.
+            </p>
+
+            <!-- Dual CTAs -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#work" class="px-7 py-3.5 rounded-full bg-forestEmerald text-sandstone hover:bg-terracotta transition-colors duration-300 font-mono text-xs font-bold uppercase tracking-[0.14em] shadow-lg shadow-forestEmerald/15">
+                Explore Selected Works
+              </a>
+              <a href="#contact" class="px-7 py-3.5 rounded-full bg-transparent border border-charcoalInk/30 text-charcoalInk hover:border-terracotta hover:text-terracotta transition-colors duration-300 font-mono text-xs font-bold uppercase tracking-[0.14em]">
+                Commission &amp; Collaborate &rarr;
+              </a>
+            </div>
+
+            <!-- Horizontal 2026 Recognition Strip -->
+            <div class="pt-6">
+              <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/15 p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <a href="#honors" class="group flex items-start gap-3.5 p-2 rounded-xl hover:bg-sandstone transition-colors">
+                  <span class="w-9 h-9 rounded-lg bg-ochre/20 border border-ochre/40 text-ochre flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-terracotta font-bold">Best Film in Turkana – 2026</p>
+                    <p class="font-serif text-lg font-semibold text-charcoalInk leading-snug group-hover:text-terracotta transition-colors">
+                      Beyond Plastic Wind &bull; Cinematographer
+                    </p>
+                  </div>
+                </a>
+
+                <a href="#honors" class="group flex items-start gap-3.5 p-2 rounded-xl hover:bg-sandstone transition-colors sm:border-l sm:border-charcoalInk/10 sm:pl-4">
+                  <span class="w-9 h-9 rounded-lg bg-forestEmerald/15 border border-forestEmerald/30 text-forestEmerald flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="9" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 010 18M12 3a14.5 14.5 0 000 18" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-forestEmerald font-bold">UNESCO Silk Road Photo Contest 2026</p>
+                    <p class="font-serif text-lg font-semibold text-charcoalInk leading-snug group-hover:text-forestEmerald transition-colors">
+                      Culture Category &bull; Shortlisted
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (45% -> 5 of 12 cols): Interactive Story Exhibition Stack -->
+          <div class="lg:col-span-5 reveal">
+            <div class="stack-wrapper relative max-w-md mx-auto lg:max-w-none pt-3 pb-4 px-3">
+              <!-- Decorative Stacked Background Gallery Cards -->
+              <div aria-hidden="true" class="stack-card-back-2 absolute inset-3 rounded-3xl bg-forestEmerald/90 border border-forestEmerald shadow-lg"></div>
+              <div aria-hidden="true" class="stack-card-back-1 absolute inset-3 rounded-3xl bg-terracotta/90 border border-terracotta shadow-lg"></div>
+
+              <!-- Foreground Interactive Exhibition Frame -->
+              <div id="exhibition-card" class="relative rounded-3xl bg-sandstone border-2 border-charcoalInk/15 p-4 sm:p-5 shadow-2xl">
+                <!-- Top Frame Metadata Bar -->
+                <div class="flex items-center justify-between font-mono text-[11px] text-mutedUmber pb-3">
+                  <span id="stack-counter" class="font-bold text-terracotta">FRAME 01 / 04</span>
+                  <span id="stack-location" class="uppercase tracking-wider">TURKANA, KENYA</span>
+                </div>
+
+                <!-- Photograph Stage -->
+                <div id="stack-image-container" class="cursor-pointer relative aspect-[4/3] rounded-2xl overflow-hidden bg-alabasterWarm group">
+                  <img
+                    id="stack-image"
+                    src="IMG_20240622_124941_384 (1).jpg"
+                    alt="Rhythms of Heritage — UNESCO Silk Road Shortlist 2026"
+                    class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105" />
+                  <div class="absolute top-3 left-3">
+                    <span id="stack-tag" class="px-3 py-1 rounded-full bg-forestEmerald text-sandstone font-mono text-[10px] uppercase tracking-wider shadow">
+                      UNESCO Silk Road Shortlist 2026
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Frame Caption & Controls -->
+                <div class="pt-4 space-y-3">
+                  <div>
+                    <h2 id="stack-title" class="font-serif text-2xl font-semibold text-charcoalInk leading-snug">
+                      Rhythms of Heritage — Culture Series
+                    </h2>
+                    <p id="stack-caption" class="text-sm text-mutedUmber mt-1 leading-relaxed">
+                      Young traditional drummers and dancers in red, white, and green attire celebrating living cultural identity.
+                    </p>
+                  </div>
+
+                  <!-- Stack Navigation Controls -->
+                  <div class="pt-2 border-t border-charcoalInk/10 flex items-center justify-between">
+                    <div class="flex items-center gap-1.5" id="stack-dots"></div>
+
+                    <div class="flex items-center gap-2">
+                      <button type="button" id="stack-prev" aria-label="Previous Frame" class="px-3 py-1.5 rounded-full border border-charcoalInk/20 hover:border-terracotta hover:text-terracotta font-mono text-xs transition-colors">
+                        &larr; Prev
+                      </button>
+                      <button type="button" id="stack-next" aria-label="Next Frame" class="px-3 py-1.5 rounded-full bg-charcoalInk text-sandstone hover:bg-terracotta font-mono text-xs transition-colors">
+                        Next &rarr;
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT / VISUAL MANIFESTO SECTION -->
+    <section id="about" class="py-24 sm:py-32 bg-sandstone border-b border-charcoalInk/15">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+        <!-- Editorial Header -->
+        <div class="max-w-3xl space-y-4 mb-16 reveal">
+          <p class="font-mono text-xs uppercase tracking-[0.22em] text-terracotta font-bold">
+            01 // VISUAL MANIFESTO &amp; STORY
+          </p>
+          <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoalInk leading-[1.08]">
+            Rooted in Lived Experience, Guided by Dignity.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- Left Vision Block (5 cols) -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <!-- Artist Vision Pull-Quote -->
+            <blockquote class="rounded-3xl bg-alabasterWarm border-l-4 border-terracotta p-6 sm:p-8 shadow-sm">
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta font-bold mb-2">
+                Vision Statement
+              </p>
+              <p class="font-serif italic text-2xl text-charcoalInk leading-relaxed">
+                &ldquo;My vision is to use visual storytelling to challenge perceptions, preserve cultural identity and highlight the resilience, creativity and contributions of refugee communities.&rdquo;
+              </p>
+            </blockquote>
+          </div>
+
+          <!-- Right Biography & 6-Pillar Thematic Grid (7 cols) -->
+          <div class="lg:col-span-7 space-y-10 reveal">
+            <div class="rounded-3xl bg-alabasterWarm border border-charcoalInk/10 p-7 sm:p-10 space-y-5 text-base sm:text-[17px] text-mutedUmber leading-relaxed">
+              <p class="font-serif text-2xl sm:text-3xl font-semibold text-charcoalInk leading-snug">
+                I am Patient Baliana, a Congolese photographer and documentary filmmaker based in Kenya.
+              </p>
+              <p>
+                My journey into visual storytelling grew from my passion for photography and my desire to document the experiences of people whose stories are often overlooked.
+              </p>
+              <p>
+                Through photography and film, I focus on refugee communities, education, culture, livelihoods, identity and everyday human experiences.
+              </p>
+              <p class="text-charcoalInk font-medium bg-sandstone p-5 rounded-2xl border border-charcoalInk/10">
+                Having grown up in a refugee community, I understand the importance of telling these stories with honesty, dignity and authenticity.
+              </p>
+            </div>
+
+            <!-- 6-Pillar Thematic Grid -->
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-forestEmerald font-bold">
+                  Six Core Storytelling Pillars
+                </h3>
+                <span class="font-mono text-[11px] text-mutedUmber">01 — 06</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-terracotta transition-colors">
+                  <span class="font-mono text-xs font-bold text-terracotta">01</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Refugee Communities</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Honoring lived agency, voice, and humanity from within the community.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-forestEmerald transition-colors">
+                  <span class="font-mono text-xs font-bold text-forestEmerald">02</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Education</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Documenting learning spaces, youth ambition, and knowledge passed forward.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-ochre transition-colors">
+                  <span class="font-mono text-xs font-bold text-ochre">03</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Culture</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Preserving heritage, music, craftsmanship, and ancestral memory.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-terracotta transition-colors">
+                  <span class="font-mono text-xs font-bold text-terracotta">04</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Livelihoods</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Highlighting creativity, enterprise, and self-reliance across East Africa.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-forestEmerald transition-colors">
+                  <span class="font-mono text-xs font-bold text-forestEmerald">05</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Identity</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Challenging narrow perceptions through nuanced, dignified portraiture.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-alabasterWarm border border-charcoalInk/10 p-5 hover:border-ochre transition-colors">
+                  <span class="font-mono text-xs font-bold text-ochre">06</span>
+                  <h4 class="font-serif text-xl font-semibold text-charcoalInk mt-1">Everyday Experiences</h4>
+                  <p class="text-xs text-mutedUmber mt-1.5 leading-relaxed">
+                    Capturing quiet warmth, joy, kinship, and daily human connection.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 2026 ACHIEVEMENTS & LAURELS (DEEP FOREST EMERALD FULL-WIDTH SECTION) -->
+    <section id="honors" class="py-24 sm:py-32 bg-forestEmerald text-sandstone relative overflow-hidden">
+      <!-- Subtle Gold/Terracotta Decorative Glow -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-ochre/10 blur-[120px]"></div>
+      <div class="pointer-events-none absolute bottom-0 left-0 w-96 h-96 rounded-full bg-terracotta/10 blur-[120px]"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 reveal">
+          <div class="space-y-3">
+            <p class="font-mono text-xs uppercase tracking-[0.24em] text-ochre font-bold">
+              02 // RECOGNITION &amp; FESTIVAL LAURELS
+            </p>
+            <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-sandstone">
+              2026 Achievements
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-sandstone/75 max-w-md leading-relaxed">
+            International and regional recognitions honoring documentary cinematography and cultural photography in 2026.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+
+          <!-- Honor 01: Best Film in Turkana – 2026 -->
+          <article class="rounded-3xl bg-forestDeep/80 border border-ochre/35 p-8 sm:p-10 flex flex-col justify-between shadow-2xl hover:border-ochre transition-all">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+                <!-- Bespoke SVG Festival Laurel Emblem -->
+                <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-ochre/15 border border-ochre/40 text-ochre">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 20c-2.8-2.2-4.5-5.6-4.5-9.5C2.5 6.8 4.4 3.6 7.5 1.8M17 20c2.8-2.2 4.5-5.6 4.5-9.5 0-3.7-1.9-6.9-5-8.7" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 11.5l2.5 2.5 4.5-5" />
+                  </svg>
+                  <span class="font-mono text-xs font-bold uppercase tracking-wider">Honor 01 &bull; Winner</span>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-terracotta text-sandstone font-mono text-xs font-bold">
+                  2026
+                </span>
+              </div>
+
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-sandstone leading-tight">
+                Best Film in Turkana – 2026
+              </h3>
+
+              <div class="mt-6 rounded-2xl bg-forestEmerald/70 border border-sandstone/10 p-5 space-y-3 font-mono text-xs">
+                <div class="flex items-center justify-between border-b border-sandstone/10 pb-2.5">
+                  <span class="text-sandstone/65 uppercase">Film</span>
+                  <span class="text-ochre font-bold text-sm">&ldquo;Beyond Plastic Wind&rdquo;</span>
+                </div>
+                <div class="flex items-center justify-between border-b border-sandstone/10 pb-2.5">
+                  <span class="text-sandstone/65 uppercase">Role</span>
+                  <span class="text-sandstone font-bold">Cinematographer</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-sandstone/65 uppercase">Region</span>
+                  <span class="text-sandstone/90">Turkana, Kenya</span>
+                </div>
+              </div>
+
+              <p class="mt-6 text-sm sm:text-base text-sandstone/80 leading-relaxed">
+                Honored for visual storytelling and documentary cinematography in <em>Beyond Plastic Wind</em>, illuminating human resilience and environmental stewardship across Turkana, Kenya.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-4 border-t border-sandstone/10 flex items-center justify-between font-mono text-[11px] uppercase tracking-widest text-ochre">
+              <span>Documentary Cinematography</span>
+              <span>Turkana 2026</span>
+            </div>
+          </article>
+
+          <!-- Honor 02: UNESCO Silk Road Photo Contest 2026 -->
+          <article class="rounded-3xl bg-forestDeep/80 border border-terracotta/40 p-8 sm:p-10 flex flex-col justify-between shadow-2xl hover:border-terracotta transition-all">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+                <!-- Bespoke SVG Laurel Emblem -->
+                <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-terracotta/20 border border-terracotta/50 text-sandstone">
+                  <svg class="w-6 h-6 text-terracotta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 20c-2.8-2.2-4.5-5.6-4.5-9.5C2.5 6.8 4.4 3.6 7.5 1.8M17 20c2.8-2.2 4.5-5.6 4.5-9.5 0-3.7-1.9-6.9-5-8.7" />
+                    <circle cx="12" cy="11" r="3" />
+                  </svg>
+                  <span class="font-mono text-xs font-bold uppercase tracking-wider">Honor 02 &bull; Shortlisted</span>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-ochre text-forestDeep font-mono text-xs font-bold">
+                  2026
+                </span>
+              </div>
+
+              <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-sandstone leading-tight">
+                UNESCO Silk Road Photo Contest 2026
+              </h3>
+
+              <div class="mt-6 rounded-2xl bg-forestEmerald/70 border border-sandstone/10 p-5 space-y-3 font-mono text-xs">
+                <div class="flex items-center justify-between border-b border-sandstone/10 pb-2.5">
+                  <span class="text-sandstone/65 uppercase">Category</span>
+                  <span class="text-ochre font-bold text-sm">Culture</span>
+                </div>
+                <div class="flex items-center justify-between border-b border-sandstone/10 pb-2.5">
+                  <span class="text-sandstone/65 uppercase">Recognition</span>
+                  <span class="text-sandstone font-bold">Shortlisted</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-sandstone/65 uppercase">Theme</span>
+                  <span class="text-sandstone/90">Cultural Identity &amp; Heritage</span>
+                </div>
+              </div>
+
+              <p class="mt-6 text-sm sm:text-base text-sandstone/80 leading-relaxed">
+                Recognized on the international stage in the Culture category for photographic work preserving living traditions, cultural identity, and shared human heritage.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-4 border-t border-sandstone/10 flex items-center justify-between font-mono text-[11px] uppercase tracking-widest text-terracotta">
+              <span>Cultural Photography</span>
+              <span>UNESCO Shortlist 2026</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MY WORK (CURATED EXHIBITION GALLERY) -->
+    <section id="work" class="py-24 sm:py-32 bg-sandstone border-b border-charcoalInk/15">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 reveal">
+          <div class="space-y-3">
+            <p class="font-mono text-xs uppercase tracking-[0.22em] text-terracotta font-bold">
+              03 // CURATED EXHIBITION GALLERY
+            </p>
+            <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoalInk">
+              My Work
+            </h2>
+            <p class="text-sm sm:text-base text-mutedUmber max-w-xl">
+              Selected documentary cinematography and photographic essays across Kenya. Click any work to open the full exhibition lightbox.
+            </p>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div id="filter-bar" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Exhibition Works">
+            <button type="button" data-filter="all" class="filter-btn active px-4 py-2.5 rounded-full bg-forestEmerald text-sandstone font-mono text-xs font-bold uppercase tracking-wider transition-all">
+              All Works (<span id="all-works-count">10</span>)
+            </button>
+            <button type="button" data-filter="community" class="filter-btn px-4 py-2.5 rounded-full bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk hover:border-terracotta font-mono text-xs uppercase tracking-wider transition-all">
+              Community &amp; Everyday Life
+            </button>
+            <button type="button" data-filter="culture" class="filter-btn px-4 py-2.5 rounded-full bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk hover:border-terracotta font-mono text-xs uppercase tracking-wider transition-all">
+              Culture &amp; Heritage
+            </button>
+            <button type="button" data-filter="monochrome" class="filter-btn px-4 py-2.5 rounded-full bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk hover:border-terracotta font-mono text-xs uppercase tracking-wider transition-all">
+              Black &amp; White Album (3)
+            </button>
+            <button type="button" data-filter="experimental" class="filter-btn px-4 py-2.5 rounded-full bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk hover:border-terracotta font-mono text-xs uppercase tracking-wider transition-all">
+              Experimental Framing
+            </button>
+          </div>
+        </div>
+
+        <!-- Editorial Grid (10 Real Uploaded Photographs) -->
+        <div id="exhibition-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+          <!-- Rendered dynamically via JavaScript -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. GET IN TOUCH (EDITORIAL STUDIO CONTACT SECTION) -->
+    <section id="contact" class="py-24 sm:py-32 bg-alabasterWarm paper-texture">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- Left Editorial Studio Info (5 cols) -->
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <p class="font-mono text-xs uppercase tracking-[0.22em] text-terracotta font-bold">
+              04 // COMMISSIONS &amp; COLLABORATIONS
+            </p>
+            <h2 class="font-serif text-4xl sm:text-5xl font-semibold text-charcoalInk leading-tight">
+              Get In Touch
+            </h2>
+            <p class="text-base text-mutedUmber leading-relaxed">
+              Available for NGO &amp; humanitarian storytelling, documentary cinematography, editorial assignments, and cultural exhibitions across Kenya and East Africa.
+            </p>
+
+            <!-- Studio Status Card -->
+            <div class="rounded-3xl bg-sandstone border border-charcoalInk/15 p-6 sm:p-7 space-y-5 shadow-sm">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-mutedUmber">Location &amp; Availability</p>
+                  <p class="font-serif text-2xl font-semibold text-charcoalInk mt-1">Based in Kenya</p>
+                  <p class="font-mono text-xs text-forestEmerald mt-0.5">Available Across East Africa</p>
+                </div>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forestEmerald/10 border border-forestEmerald/25 font-mono text-[11px] text-forestEmerald font-bold">
+                  <span class="w-2 h-2 rounded-full bg-forestEmerald animate-pulse"></span>
+                  Open
+                </span>
+              </div>
+
+              <div class="border-t border-charcoalInk/10 pt-4 space-y-2.5">
+                <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-mutedUmber">Direct Studio Email</p>
+                <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-alabasterWarm border border-charcoalInk/15">
+                  <span id="studio-email" class="font-mono text-xs font-bold text-charcoalInk truncate">contact@patientbaliana.com</span>
+                  <button type="button" id="copy-email-btn" class="px-3.5 py-1.5 rounded-full bg-terracotta text-sandstone hover:bg-terracottaDark font-mono text-[11px] font-bold transition-colors shrink-0">
+                    Copy Email
+                  </button>
+                </div>
+              </div>
+
+              <div class="border-t border-charcoalInk/10 pt-4 flex items-center justify-between font-mono text-xs text-mutedUmber">
+                <span>ARCHIVE HANDLE</span>
+                <span class="text-charcoalInk font-bold">@patientbaliana</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Commission Form (7 cols) -->
+          <div class="lg:col-span-7 reveal">
+            <div class="rounded-3xl bg-sandstone border border-charcoalInk/15 p-7 sm:p-10 shadow-sm">
+              <form id="commission-form" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="input-name" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
+                      Your Name
+                    </label>
+                    <input type="text" id="input-name" required placeholder="e.g. Amina Hassan"
+                      class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm" />
+                  </div>
+                  <div>
+                    <label for="input-org" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
+                      Organization / Publication
+                    </label>
+                    <input type="text" id="input-org" required placeholder="e.g. Documentary Film / NGO / Press"
+                      class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="input-type" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
+                    Project Type
+                  </label>
+                  <select id="input-type"
+                    class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk focus:outline-none focus:border-terracotta transition-colors text-sm">
+                    <option value="Documentary Cinematography">Documentary Cinematography</option>
+                    <option value="Editorial Photography">Editorial Photography</option>
+                    <option value="NGO / Humanitarian Storytelling">NGO / Humanitarian Storytelling</option>
+                    <option value="Cultural Exhibition">Cultural Exhibition</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="input-message" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
+                    Message &amp; Story Brief
+                  </label>
+                  <textarea id="input-message" rows="4" required placeholder="Tell me about the story, location, and timeline..."
+                    class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                  class="w-full sm:w-auto px-8 py-4 rounded-full bg-terracotta text-sandstone hover:bg-terracottaDark transition-colors font-mono text-xs font-bold uppercase tracking-[0.16em] shadow-lg shadow-terracotta/20">
+                  Send Project Inquiry
+                </button>
+              </form>
+
+              <!-- Instant Confirmation State -->
+              <div id="form-confirmation" class="hidden rounded-2xl bg-forestEmerald text-sandstone p-7 space-y-3">
+                <div class="flex items-center gap-2.5 text-ochre font-mono text-xs font-bold uppercase tracking-wider">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  <span>Inquiry Sent Successfully</span>
+                </div>
+                <p id="confirmation-text" class="text-sm sm:text-base text-sandstone/90 leading-relaxed"></p>
+                <button type="button" id="reset-form-btn" class="font-mono text-xs text-ochre underline hover:text-sandstone transition-colors">
+                  Send another inquiry
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-forestDeep text-sandstone border-t border-sandstone/10 py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+      <div class="text-center lg:text-left">
+        <p class="font-mono text-sm font-bold tracking-[0.14em]">PB // PATIENT BALIANA</p>
+        <p class="font-mono text-xs text-sandstone/65 mt-1">Congolese Photographer &amp; Documentary Filmmaker &bull; Based in Kenya</p>
+      </div>
+      <div class="flex flex-col items-center gap-3">
+        <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-sandstone/55">Follow the work</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="https://www.linkedin.com/in/patient-baliana-77503a369/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)" class="inline-flex items-center gap-2 rounded-full border border-sandstone/15 px-4 py-2.5 font-mono text-xs text-sandstone/80 transition-colors hover:border-ochre hover:text-ochre">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.026-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.6 0 4.265 2.37 4.265 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://www.instagram.com/patient_photography4/" target="_blank" rel="noopener noreferrer" aria-label="Patient Photography Instagram (opens in a new tab)" class="inline-flex items-center gap-2 rounded-full border border-sandstone/15 px-4 py-2.5 font-mono text-xs text-sandstone/80 transition-colors hover:border-ochre hover:text-ochre">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Photography</span>
+          </a>
+          <a href="https://www.instagram.com/patient_art_06/" target="_blank" rel="noopener noreferrer" aria-label="Patient Art Instagram (opens in a new tab)" class="inline-flex items-center gap-2 rounded-full border border-sandstone/15 px-4 py-2.5 font-mono text-xs text-sandstone/80 transition-colors hover:border-ochre hover:text-ochre">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Art</span>
+          </a>
+        </div>
+      </div>
+      <div class="flex flex-col items-center gap-3 lg:items-end">
+        <p class="font-mono text-xs text-sandstone/50">&copy; 2026 Patient Baliana</p>
+        <button type="button" id="admin-open" class="font-mono text-[10px] uppercase tracking-wider text-sandstone/60 hover:text-ochre transition-colors">
+          Admin: Manage Stories
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SECURE PORTFOLIO ADMIN -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-forestDeep/85 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+    <div class="relative w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-3xl bg-sandstone border border-charcoalInk/20 shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 bg-alabasterWarm border-b border-charcoalInk/10">
+        <div>
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-terracotta font-bold">Administrator</p>
+          <h2 id="admin-title" class="font-serif text-2xl font-semibold text-charcoalInk">Portfolio manager</h2>
+        </div>
+        <button type="button" id="admin-close" aria-label="Close admin editor" class="w-9 h-9 rounded-full bg-sandstone border border-charcoalInk/15 hover:bg-terracotta hover:text-sandstone text-charcoalInk flex items-center justify-center transition-colors">
+          &times;
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5">
+        <p id="admin-status" class="text-xs text-mutedUmber leading-relaxed" role="status">
+          Sign in with the authorized administrator email to manage published stories.
+        </p>
+        <p class="text-xs text-mutedUmber leading-relaxed">
+          Initial setup: <a href="supabase-setup.sql" class="text-terracotta underline" target="_blank" rel="noopener">download the database policies</a>, invite the administrator in Supabase Auth, disable public sign-ups, and set your deployed site as an allowed redirect URL.
+        </p>
+        <form id="admin-login-form" class="space-y-4">
+          <label class="block space-y-1.5">
+            <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Administrator email</span>
+            <input id="admin-email" name="email" type="email" autocomplete="email" required value="patientbaliana2@gmail.com" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none" />
+          </label>
+          <button id="admin-login-submit" type="submit" class="w-full px-5 py-3 rounded-full bg-forestEmerald text-sandstone hover:bg-terracotta font-mono text-xs font-bold uppercase tracking-wider">Email me a sign-in link</button>
+        </form>
+        <div id="admin-editor" class="hidden space-y-5">
+          <div class="flex items-center justify-between gap-3 border-y border-charcoalInk/10 py-3">
+            <span id="admin-signed-in-as" class="font-mono text-xs text-mutedUmber"></span>
+            <button type="button" id="admin-signout" class="font-mono text-[10px] uppercase tracking-wider text-terracotta hover:text-terracottaDark">Sign out</button>
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-semibold text-charcoalInk">Published stories</h3>
+            <div id="admin-post-list" class="mt-3 space-y-2"></div>
+          </div>
+          <form id="admin-form" class="space-y-4 border-t border-charcoalInk/10 pt-5">
+            <input id="admin-post-id" type="hidden" />
+            <h3 id="admin-form-heading" class="font-serif text-xl font-semibold text-charcoalInk">Publish new work</h3>
+            <label class="block space-y-1.5">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Title</span>
+              <input id="admin-post-title" required maxlength="100" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none" />
+            </label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="block space-y-1.5">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Album</span>
+                <select id="admin-post-category" required class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none">
+                  <option value="community">Community &amp; Sport</option>
+                  <option value="culture">Culture &amp; Heritage</option>
+                  <option value="monochrome">Black &amp; White Album</option>
+                  <option value="experimental">Experimental Framing</option>
+                </select>
+              </label>
+              <label class="block space-y-1.5">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Location</span>
+                <input id="admin-post-location" required maxlength="80" placeholder="Kenya • Community" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none" />
+              </label>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="block space-y-1.5">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Recognition</span>
+                <input id="admin-post-recognition" required maxlength="100" value="Portfolio Feature" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none" />
+              </label>
+              <label class="block space-y-1.5">
+                <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Medium</span>
+                <input id="admin-post-medium" required maxlength="80" value="Documentary Photography" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none" />
+              </label>
+            </div>
+            <label class="block space-y-1.5">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Photo <span id="admin-photo-required">(required)</span></span>
+              <input id="admin-post-image" type="file" accept="image/*" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk file:mr-3 file:rounded-full file:border-0 file:bg-forestEmerald file:px-4 file:py-2 file:font-mono file:text-[10px] file:font-bold file:uppercase file:text-sandstone" />
+              <span class="block text-xs text-mutedUmber">Choose a new photo when creating a post, or optionally replace it while editing.</span>
+            </label>
+            <label class="block space-y-1.5">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Caption</span>
+              <textarea id="admin-post-excerpt" required maxlength="220" rows="2" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none"></textarea>
+            </label>
+            <label class="block space-y-1.5">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-charcoalInk font-bold">Story details</span>
+              <textarea id="admin-post-synopsis" required maxlength="600" rows="3" class="w-full rounded-xl border border-charcoalInk/20 bg-white px-4 py-3 text-sm text-charcoalInk focus:border-terracotta focus:outline-none"></textarea>
+            </label>
+            <p id="admin-error" class="hidden text-sm text-red-700" role="alert"></p>
+            <div class="flex justify-end gap-3 pt-2">
+              <button type="button" id="admin-cancel" class="hidden px-5 py-2.5 rounded-full border border-charcoalInk/20 text-charcoalInk hover:border-terracotta font-mono text-xs font-bold uppercase tracking-wider">Cancel edit</button>
+              <button id="admin-submit" type="submit" class="px-5 py-2.5 rounded-full bg-terracotta text-sandstone hover:bg-terracottaDark font-mono text-xs font-bold uppercase tracking-wider">Publish work</button>
+            </div>
+          </form>
+        </div>
+        <p id="admin-error-login" class="hidden text-sm text-red-700" role="alert"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE EXHIBITION LIGHTBOX MODAL -->
+  <div id="exhibition-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-forestDeep/85 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative w-full max-w-4xl rounded-3xl bg-sandstone border border-charcoalInk/20 overflow-hidden shadow-2xl">
+      <!-- Modal Top Bar -->
+      <div class="flex items-center justify-between px-6 py-4 bg-alabasterWarm border-b border-charcoalInk/10">
+        <div class="flex items-center gap-3 font-mono text-xs">
+          <span id="modal-counter" class="font-bold text-terracotta">01 / 06</span>
+          <span id="modal-category" class="uppercase tracking-wider text-mutedUmber"></span>
+        </div>
+        <button type="button" id="modal-close" aria-label="Close Exhibition Modal" class="w-9 h-9 rounded-full bg-sandstone border border-charcoalInk/15 hover:bg-terracotta hover:text-sandstone text-charcoalInk flex items-center justify-center transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Content -->
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- High-Res Visual Frame -->
+        <div class="lg:col-span-7 relative bg-forestDeep aspect-[4/3] lg:aspect-auto">
+          <img id="modal-image" src="" alt="" class="w-full h-full object-cover" />
+          <div class="absolute inset-x-4 bottom-4 flex items-center justify-between">
+            <button type="button" id="modal-prev" class="px-4 py-2 rounded-full bg-sandstone/95 text-charcoalInk hover:bg-terracotta hover:text-sandstone font-mono text-xs font-bold shadow transition-colors">
+              &larr; Prev
+            </button>
+            <button type="button" id="modal-next" class="px-4 py-2 rounded-full bg-sandstone/95 text-charcoalInk hover:bg-terracotta hover:text-sandstone font-mono text-xs font-bold shadow transition-colors">
+              Next &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Exhibition Story & Specs -->
+        <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-6 bg-sandstone">
+          <div class="space-y-4">
+            <span id="modal-recognition" class="inline-block px-3 py-1 rounded-full bg-ochre/20 border border-ochre/40 font-mono text-[11px] font-bold text-charcoalInk"></span>
+            <h3 id="modal-title" class="font-serif text-3xl font-semibold text-charcoalInk leading-tight"></h3>
+
+            <div class="grid grid-cols-2 gap-3 py-3 border-y border-charcoalInk/10 font-mono text-xs">
+              <div>
+                <span class="text-mutedUmber block text-[10px] uppercase">Medium</span>
+                <span id="modal-medium" class="text-charcoalInk font-bold mt-0.5 block"></span>
+              </div>
+              <div>
+                <span class="text-mutedUmber block text-[10px] uppercase">Location &amp; Year</span>
+                <span id="modal-location" class="text-terracotta font-bold mt-0.5 block"></span>
+              </div>
+            </div>
+
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-widest text-forestEmerald font-bold mb-1.5">Story Synopsis</p>
+              <p id="modal-synopsis" class="text-sm text-mutedUmber leading-relaxed"></p>
+            </div>
+          </div>
+
+          <a href="#contact" id="modal-commission-link" class="w-full text-center py-3.5 rounded-full bg-forestEmerald text-sandstone hover:bg-terracotta transition-colors font-mono text-xs font-bold uppercase tracking-wider">
+            Inquire About This Series
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3 rounded-full bg-forestEmerald text-sandstone font-mono text-xs font-bold shadow-xl border border-ochre/40">
+    Copied to clipboard
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script>
+    // 1. Hero Story Exhibition Stack Data (Featuring Patient Baliana's Real Photographs)
+    const stackFrames = [
+      {
+        location: 'KENYA • CULTURE ARCHIVE',
+        tag: 'UNESCO Silk Road Shortlist 2026',
+        title: 'Rhythms of Heritage — Culture Series',
+        caption: 'Young traditional drummers and dancers in red, white, and green attire celebrating living cultural identity.',
+        image: 'IMG_20240622_124941_384 (1).jpg'
+      },
+      {
+        location: 'KENYA • COMMUNITY PITCH',
+        tag: 'Experimental Visual Storytelling',
+        title: 'Number 26 — Portal to the Pitch',
+        caption: 'A young player in a blue number 26 jersey walks onto the pitch, seen through a torn mesh opening.',
+        image: 'mti (3) copy (1).jpg'
+      },
+      {
+        location: 'KENYA • MONOCHROME SERIES',
+        tag: 'Identity & Reflection',
+        title: 'Quiet Contemplation Beneath the Acacia',
+        caption: 'Intimate black-and-white portraiture honoring interiority, dignity, and lived human experience.',
+        image: 'SBL_9858 copyt.jpg'
+      },
+      {
+        location: 'KENYA • COMMUNITY PITCH',
+        tag: 'Community & Sport',
+        title: 'A Goalkeeper\'s Focus',
+        caption: 'A young goalkeeper in a green-and-white striped jersey watches through the orange goal net on a sandy community pitch.',
+        image: 'SBL_8129 copy.jpg'
+      },
+      {
+        location: 'KENYA • COMMUNITY ROAD',
+        tag: 'Everyday Livelihoods',
+        title: 'A Pause Along the Road',
+        caption: 'A man stands beside a bicycle loaded with leafy greens as he talks with a woman on a community road.',
+        image: '_MG_9745 copy.jpg'
+      }
+    ];
+
+    let currentStackIdx = 0;
+    const stackImage = document.getElementById('stack-image');
+    const stackDots = document.getElementById('stack-dots');
+    const stackDotButtons = stackFrames.map((frame, idx) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.dataset.slide = String(idx);
+      dot.setAttribute('aria-label', `View Frame ${idx + 1}`);
+      dot.setAttribute('aria-pressed', 'false');
+      dot.className = 'stack-dot w-2 h-2 rounded-full bg-charcoalInk/25 hover:bg-charcoalInk/50 transition-all';
+      stackDots.appendChild(dot);
+      return dot;
+    });
+
+    function showStackFrame(index) {
+      currentStackIdx = (index + stackFrames.length) % stackFrames.length;
+      const frame = stackFrames[currentStackIdx];
+      document.getElementById('stack-counter').textContent =
+        `FRAME ${String(currentStackIdx + 1).padStart(2, '0')} / ${String(stackFrames.length).padStart(2, '0')}`;
+      document.getElementById('stack-location').textContent = frame.location;
+      document.getElementById('stack-tag').textContent = frame.tag;
+      document.getElementById('stack-title').textContent = frame.title;
+      document.getElementById('stack-caption').textContent = frame.caption;
+      stackImage.src = frame.image;
+      stackImage.alt = frame.title;
+
+      stackDotButtons.forEach((dot, dotIndex) => {
+        const isActive = dotIndex === currentStackIdx;
+        dot.classList.toggle('w-6', isActive);
+        dot.classList.toggle('w-2', !isActive);
+        dot.classList.toggle('bg-terracotta', isActive);
+        dot.classList.toggle('bg-charcoalInk/25', !isActive);
+        dot.setAttribute('aria-pressed', String(isActive));
+      });
+    }
+
+    stackDotButtons.forEach((dot) => {
+      dot.addEventListener('click', () => showStackFrame(Number(dot.dataset.slide)));
+    });
+    document.getElementById('stack-prev').addEventListener('click', () => {
+      showStackFrame(currentStackIdx - 1);
+    });
+    document.getElementById('stack-next').addEventListener('click', () => {
+      showStackFrame(currentStackIdx + 1);
+    });
+    showStackFrame(0);
+
+    // 2. Curated Exhibition Works Data
+    const curatedWorks = [
+      {
+        title: 'Rhythms of Cultural Pride',
+        category: 'culture',
+        categoryLabel: 'Culture & Heritage',
+        recognition: 'UNESCO Silk Road Photo Contest 2026 • Shortlisted',
+        medium: 'Color Documentary Photography',
+        location: 'Kenya • Cultural Celebration',
+        image: 'IMG_20240622_124941_384 (1).jpg',
+        excerpt: 'Vibrant cultural celebration with young traditional drummers and dancers in red, white, and green attire performing under open skies.',
+        synopsis: 'Shortlisted in the Culture category of the UNESCO Silk Road Photo Contest 2026. Dynamic movement, ancestral drums, and ceremonial colors preserve cultural identity and collective joy across generations.'
+      },
+      {
+        title: 'Gaze Through the Net',
+        category: 'community',
+        categoryLabel: 'Community & Sport',
+        recognition: 'Youth & Everyday Life Series',
+        medium: '35mm Documentary Portraiture',
+        location: 'Kenya • Community Pitch',
+        image: 'SBL_8129 copy.jpg',
+        excerpt: 'Young goalkeeper looking intently through the orange goal net in a green-and-white striped jersey on a sandy community pitch.',
+        synopsis: 'Shot through the weathered orange mesh of a neighborhood goal post, this portrait captures focus, anticipation, and quiet determination during an afternoon community match.'
+      },
+      {
+        title: 'A Pause Along the Road',
+        category: 'community',
+        categoryLabel: 'Community & Everyday Life',
+        recognition: 'Everyday Livelihoods Series',
+        medium: 'Documentary Photography',
+        location: 'Kenya • Community Road',
+        image: '_MG_9745 copy.jpg',
+        excerpt: 'A man stands with a bicycle loaded with leafy greens, speaking with a woman beside a corrugated-metal shelter.',
+        synopsis: 'A roadside encounter brings together conversation, transport, and daily work: a bicycle carries a large bundle of leafy produce as two community members pause together.'
+      },
+      {
+        title: 'Children at Play on the Earth',
+        category: 'culture',
+        categoryLabel: 'Culture & Heritage',
+        recognition: 'Everyday Human Experiences',
+        medium: 'Documentary Photography',
+        location: 'Kenya • Community Grounds',
+        image: 'IMGL6702.jpg',
+        excerpt: 'Four children sit together on bare earth, focused on a shared game.',
+        synopsis: 'A close, elevated view captures four children gathered on the ground, sharing a quiet moment of play in their community.'
+      },
+      {
+        title: 'Number 26 — Portal to the Pitch',
+        category: 'experimental',
+        categoryLabel: 'Experimental Framing',
+        recognition: 'Experimental Visual Storytelling',
+        medium: 'In-Camera Aperture Framing',
+        location: 'Kenya • 2026',
+        image: 'mti (3) copy (1).jpg',
+        excerpt: 'Creative through-the-mesh framing showing a boy in a blue number 26 jersey walking onto the pitch while another child watches.',
+        synopsis: 'Using torn synthetic mesh as a natural frame-within-a-frame, the composition isolates the quiet stride of a young player stepping into the sunlight.'
+      },
+      {
+        title: 'Reflections After the Rain',
+        category: 'monochrome',
+        categoryLabel: 'Black & White Album',
+        recognition: 'Fine-Art Landscape Archive',
+        medium: 'Black & White Documentary Photography',
+        location: 'Kenya • Neighborhood Street',
+        image: 'ig (6).jpg',
+        excerpt: 'Moody black-and-white fine-art street landscape showing reflections in rainwater puddles lined by acacia trees and corrugated fences.',
+        synopsis: 'After a brief downpour, standing water turns an everyday pathway into a mirror—reflecting towering acacia canopies, corrugated iron walls, and quiet community life.'
+      },
+      {
+        title: 'Stillness Beneath the Branches',
+        category: 'monochrome',
+        categoryLabel: 'Black & White Album',
+        recognition: 'Identity & Dignity Series',
+        medium: 'Black & White Portrait Photography',
+        location: 'Kenya • Monochrome Study',
+        image: 'SBL_9858 copyt.jpg',
+        excerpt: 'Intimate black-and-white portrait of a thoughtful young man resting his chin on his hand beneath a gnarled tree.',
+        synopsis: 'A close, unhurried monochrome portrait honoring introspection and personal dignity—inviting the viewer to pause and meet the subject with empathy and respect.'
+      },
+      {
+        title: 'Under the Bare Acacia',
+        category: 'monochrome',
+        categoryLabel: 'Black & White Album',
+        recognition: 'Environmental Portrait Series',
+        medium: 'Wide Black & White Documentary',
+        location: 'Kenya • Perimeter Landscape',
+        image: 'SBL_9857 copy.jpg',
+        excerpt: 'Wide black-and-white environmental portrait of the young man seated beneath a sprawling bare acacia tree against a perimeter fence.',
+        synopsis: 'Stepping back to reveal the wider environment, the sprawling branches of a bare acacia tree arch above a solitary figure—balancing vulnerability, resilience, and stillness.'
+      },
+      {
+        title: 'Gathering at the Goalpost',
+        category: 'community',
+        categoryLabel: 'Community & Sport',
+        recognition: 'Community Cohesion Series',
+        medium: 'Wide Documentary Photography',
+        location: 'Kenya • Community Pitch',
+        image: 'SBL_8162 copy.jpg',
+        excerpt: 'A wide view of young players gathered around an orange-netted goalpost beneath a patterned sky.',
+        synopsis: 'The handmade goalpost anchors a lively community pitch where young players gather to share the game.'
+      },
+      {
+        title: 'Mid-Throw Momentum',
+        category: 'community',
+        categoryLabel: 'Community & Sport',
+        recognition: 'Youth & Resilience Series',
+        medium: 'Action Documentary Photography',
+        location: 'Kenya • Dusty Pitch',
+        image: 'SBL_8189 copy.jpg',
+        excerpt: 'Dynamic action shot of a young footballer in a green-and-white striped jersey mid-throw with a classic black-and-white soccer ball.',
+        synopsis: 'Suspended in mid-motion, this frame celebrates athleticism, spirit, and the unbridled joy of sport across dusty community pitches.'
+      }
+    ];
+
+    const categoryLabels = {
+      community: 'Community & Sport',
+      culture: 'Culture & Heritage',
+      monochrome: 'Black & White Album',
+      experimental: 'Experimental Framing'
+    };
+    let exhibitionWorks = [...curatedWorks];
+    let supabaseClient = null;
+    let supabaseConfigError = '';
+    const supabaseConfig = window.PORTFOLIO_SUPABASE_CONFIG;
+
+    try {
+      if (!window.supabase || !supabaseConfig || !supabaseConfig.url || !supabaseConfig.anonKey) {
+        supabaseConfigError = 'Online publishing is not configured yet. Add the Supabase project URL and public anon key to supabase-config.js.';
+      } else {
+        supabaseClient = window.supabase.createClient(supabaseConfig.url, supabaseConfig.anonKey);
+      }
+    } catch (error) {
+      supabaseConfigError = 'The Supabase configuration is invalid. Check supabase-config.js.';
+      console.error('Unable to initialize Supabase:', error);
+    }
+
+    function mapPublishedPost(post) {
+      const { data } = supabaseClient.storage.from('portfolio-images').getPublicUrl(post.image_path);
+      return {
+        id: post.id,
+        title: post.title,
+        category: post.category,
+        categoryLabel: categoryLabels[post.category],
+        recognition: post.recognition,
+        medium: post.medium,
+        location: post.location,
+        image: data.publicUrl,
+        imagePath: post.image_path,
+        excerpt: post.excerpt,
+        synopsis: post.synopsis
+      };
+    }
+
+    const exhibitionGrid = document.getElementById('exhibition-grid');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    let activeWorks = [...exhibitionWorks];
+    let currentModalIdx = 0;
+    document.getElementById('all-works-count').textContent = String(exhibitionWorks.length);
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (character) => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+      })[character]);
+    }
+
+    function renderExhibitionGrid(filter = 'all') {
+      activeWorks = filter === 'all'
+        ? [...exhibitionWorks]
+        : exhibitionWorks.filter(item => item.category === filter);
+
+      exhibitionGrid.innerHTML = activeWorks.map((item, idx) => `
+        <article data-idx="${idx}" class="exhibition-item group cursor-pointer rounded-3xl bg-alabasterWarm border border-charcoalInk/12 overflow-hidden flex flex-col justify-between hover:border-terracotta transition-all duration-300 hover:-translate-y-1 shadow-sm">
+          <div>
+            <div class="relative aspect-[4/5] bg-forestEmerald overflow-hidden">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-sandstone/95 text-charcoalInk font-mono text-[10px] font-bold uppercase tracking-wider shadow-sm">
+                  ${escapeHtml(item.categoryLabel)}
+                </span>
+              </div>
+              <div class="absolute bottom-3 left-3.5 right-3.5">
+                <span class="inline-block px-3 py-1 rounded-full bg-forestEmerald/95 text-ochre font-mono text-[10px] font-bold shadow">
+                  ${escapeHtml(item.recognition)}
+                </span>
+              </div>
+            </div>
+
+            <div class="p-6 space-y-2">
+              <p class="font-mono text-[11px] text-terracotta font-bold uppercase tracking-wider">${escapeHtml(item.location)}</p>
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoalInk group-hover:text-terracotta transition-colors">
+                ${escapeHtml(item.title)}
+              </h3>
+              <p class="text-sm text-mutedUmber leading-relaxed">
+                ${escapeHtml(item.excerpt)}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-charcoalInk/10 flex items-center justify-between font-mono text-xs text-forestEmerald font-bold group-hover:text-terracotta transition-colors">
+            <span>Open Exhibition Frame</span>
+            <span>&rarr;</span>
+          </div>
+        </article>
+      `).join('');
+
+      document.querySelectorAll('.exhibition-item').forEach(card => {
+        card.addEventListener('click', () => {
+          openModal(parseInt(card.getAttribute('data-idx'), 10));
+        });
+      });
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('active', 'bg-forestEmerald', 'text-sandstone', 'font-bold');
+          b.classList.add('bg-alabasterWarm', 'border', 'border-charcoalInk/15', 'text-charcoalInk');
+        });
+        btn.classList.add('active', 'bg-forestEmerald', 'text-sandstone', 'font-bold');
+        btn.classList.remove('bg-alabasterWarm', 'border', 'border-charcoalInk/15', 'text-charcoalInk');
+        renderExhibitionGrid(btn.getAttribute('data-filter'));
+      });
+    });
+
+    renderExhibitionGrid('all');
+
+    // 3. Exhibition Lightbox Modal
+    const modal = document.getElementById('exhibition-modal');
+    const modalClose = document.getElementById('modal-close');
+    const modalPrev = document.getElementById('modal-prev');
+    const modalNext = document.getElementById('modal-next');
+    const modalCommissionLink = document.getElementById('modal-commission-link');
+
+    function populateModal() {
+      const work = activeWorks[currentModalIdx];
+      if (!work) return;
+      document.getElementById('modal-counter').textContent = `${String(currentModalIdx + 1).padStart(2, '0')} / ${String(activeWorks.length).padStart(2, '0')}`;
+      document.getElementById('modal-category').textContent = work.categoryLabel;
+      const img = document.getElementById('modal-image');
+      img.src = work.image;
+      img.alt = work.title;
+      document.getElementById('modal-recognition').textContent = work.recognition;
+      document.getElementById('modal-title').textContent = work.title;
+      document.getElementById('modal-medium').textContent = work.medium;
+      document.getElementById('modal-location').textContent = work.location;
+      document.getElementById('modal-synopsis').textContent = work.synopsis;
+    }
+
+    function openModal(idx) {
+      currentModalIdx = idx;
+      populateModal();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    modalPrev.addEventListener('click', () => {
+      currentModalIdx = (currentModalIdx - 1 + activeWorks.length) % activeWorks.length;
+      populateModal();
+    });
+
+    modalNext.addEventListener('click', () => {
+      currentModalIdx = (currentModalIdx + 1) % activeWorks.length;
+      populateModal();
+    });
+
+    modalClose.addEventListener('click', closeModal);
+    modalCommissionLink.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!adminModal.classList.contains('hidden') && e.key === 'Escape') closeAdminModal();
+      if (modal.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeModal();
+      if (e.key === 'ArrowLeft') modalPrev.click();
+      if (e.key === 'ArrowRight') modalNext.click();
+    });
+
+    // 4. Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    mobileBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // 5. One-Click Copy Email & Toast
+    const toastBanner = document.getElementById('toast-banner');
+    function showToast(message) {
+      toastBanner.textContent = message;
+      toastBanner.classList.remove('hidden');
+      setTimeout(() => toastBanner.classList.add('hidden'), 2600);
+    }
+
+    const ADMIN_EMAIL = 'patientbaliana2@gmail.com';
+    const adminModal = document.getElementById('admin-modal');
+    const adminLoginForm = document.getElementById('admin-login-form');
+    const adminLoginError = document.getElementById('admin-error-login');
+    const adminLoginSubmit = document.getElementById('admin-login-submit');
+    const adminEditor = document.getElementById('admin-editor');
+    const adminStatus = document.getElementById('admin-status');
+    const adminForm = document.getElementById('admin-form');
+    const adminError = document.getElementById('admin-error');
+    const adminSubmit = document.getElementById('admin-submit');
+    const adminPostList = document.getElementById('admin-post-list');
+    const adminPostImage = document.getElementById('admin-post-image');
+    let adminPosts = [];
+
+    function closeAdminModal() {
+      adminModal.classList.add('hidden');
+      adminModal.classList.remove('flex');
+    }
+
+    function showAdminError(message, target = adminLoginError) {
+      target.textContent = message;
+      target.classList.remove('hidden');
+    }
+
+    function clearAdminErrors() {
+      [adminLoginError, adminError].forEach((element) => {
+        element.textContent = '';
+        element.classList.add('hidden');
+      });
+    }
+
+    function showAdminLogin() {
+      adminLoginForm.classList.remove('hidden');
+      adminEditor.classList.add('hidden');
+    }
+
+    async function renderAdminPosts() {
+      const { data, error } = await supabaseClient
+        .from('portfolio_posts')
+        .select('id,title,category,recognition,medium,location,image_path,excerpt,synopsis')
+        .order('created_at', { ascending: false });
+      if (error) throw error;
+
+      adminPosts = data;
+      adminPostList.innerHTML = adminPosts.length
+        ? adminPosts.map((post) => `
+          <div class="flex items-center justify-between gap-3 rounded-xl bg-alabasterWarm px-4 py-3">
+            <div class="min-w-0">
+              <p class="truncate font-serif text-lg font-semibold text-charcoalInk">${escapeHtml(post.title)}</p>
+              <p class="font-mono text-[10px] uppercase tracking-wider text-mutedUmber">${escapeHtml(categoryLabels[post.category] || post.category)}</p>
+            </div>
+            <button type="button" data-edit-post="${escapeHtml(post.id)}" class="shrink-0 rounded-full border border-charcoalInk/20 px-4 py-2 font-mono text-[10px] font-bold uppercase text-charcoalInk hover:border-terracotta hover:text-terracotta">Edit</button>
+          </div>
+        `).join('')
+        : '<p class="rounded-xl bg-alabasterWarm px-4 py-3 text-sm text-mutedUmber">No online stories yet. Publish your first work below.</p>';
+
+      adminPostList.querySelectorAll('[data-edit-post]').forEach((button) => {
+        button.addEventListener('click', () => {
+          const post = adminPosts.find((item) => item.id === button.dataset.editPost);
+          if (!post) return;
+          document.getElementById('admin-post-id').value = post.id;
+          document.getElementById('admin-post-title').value = post.title;
+          document.getElementById('admin-post-category').value = post.category;
+          document.getElementById('admin-post-location').value = post.location;
+          document.getElementById('admin-post-recognition').value = post.recognition;
+          document.getElementById('admin-post-medium').value = post.medium;
+          document.getElementById('admin-post-excerpt').value = post.excerpt;
+          document.getElementById('admin-post-synopsis').value = post.synopsis;
+          document.getElementById('admin-form-heading').textContent = 'Edit published story';
+          document.getElementById('admin-photo-required').textContent = '(optional when editing)';
+          document.getElementById('admin-submit').textContent = 'Save changes';
+          document.getElementById('admin-cancel').classList.remove('hidden');
+          clearAdminErrors();
+          adminForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    }
+
+    async function loadPublishedPosts() {
+      if (!supabaseClient) return;
+      const { data, error } = await supabaseClient
+        .from('portfolio_posts')
+        .select('id,title,category,recognition,medium,location,image_path,excerpt,synopsis')
+        .order('created_at', { ascending: false });
+      if (error) {
+        console.error('Unable to load published portfolio posts:', error);
+        showToast('Online portfolio stories could not be loaded');
+        return;
+      }
+
+      exhibitionWorks = [...curatedWorks, ...data.map(mapPublishedPost)];
+      document.getElementById('all-works-count').textContent = String(exhibitionWorks.length);
+      renderExhibitionGrid(document.querySelector('.filter-btn.active').dataset.filter);
+    }
+
+    async function handleAdminSession(session) {
+      const email = session && session.user && session.user.email;
+      if (!email) {
+        showAdminLogin();
+        return;
+      }
+      if (email.toLowerCase() !== ADMIN_EMAIL) {
+        await supabaseClient.auth.signOut();
+        showAdminLogin();
+        showAdminError('This account is not authorized to manage the portfolio.');
+        return;
+      }
+
+      adminLoginForm.classList.add('hidden');
+      adminEditor.classList.remove('hidden');
+      document.getElementById('admin-signed-in-as').textContent = email;
+      adminStatus.textContent = 'You are signed in. Changes are shared with portfolio visitors.';
+      clearAdminErrors();
+      try {
+        await renderAdminPosts();
+      } catch (error) {
+        console.error('Unable to load admin portfolio entries:', error);
+        showAdminError('Published stories could not be loaded. Check the Supabase table setup and access policies.', adminError);
+      }
+    }
+
+    if (supabaseClient) {
+      supabaseClient.auth.onAuthStateChange((_event, session) => {
+        setTimeout(() => handleAdminSession(session), 0);
+      });
+    }
+
+    document.getElementById('admin-open').addEventListener('click', async () => {
+      clearAdminErrors();
+      adminModal.classList.remove('hidden');
+      adminModal.classList.add('flex');
+      if (!supabaseClient) {
+        adminStatus.textContent = `${supabaseConfigError} Run supabase-setup.sql, invite ${ADMIN_EMAIL} in Supabase Auth, disable public sign-ups, set the deployed site as an allowed redirect URL, then add your project URL and public anon key to supabase-config.js. Never put a service-role key in the website.`;
+        adminLoginForm.classList.add('hidden');
+        adminEditor.classList.add('hidden');
+        return;
+      }
+
+      adminStatus.textContent = 'Sign in with the authorized administrator email to manage published stories.';
+      adminLoginForm.classList.remove('hidden');
+      const { data, error } = await supabaseClient.auth.getSession();
+      if (error) {
+        showAdminError('Could not check the administrator session. Please try again.');
+        console.error('Unable to read administrator session:', error);
+        return;
+      }
+      await handleAdminSession(data.session);
+    });
+
+    document.getElementById('admin-close').addEventListener('click', closeAdminModal);
+    document.getElementById('admin-cancel').addEventListener('click', () => {
+      adminForm.reset();
+      document.getElementById('admin-post-id').value = '';
+      document.getElementById('admin-form-heading').textContent = 'Publish new work';
+      document.getElementById('admin-photo-required').textContent = '(required)';
+      document.getElementById('admin-submit').textContent = 'Publish work';
+      document.getElementById('admin-cancel').classList.add('hidden');
+      clearAdminErrors();
+    });
+    adminModal.addEventListener('click', (event) => {
+      if (event.target === adminModal) closeAdminModal();
+    });
+
+    adminLoginForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      clearAdminErrors();
+      const email = document.getElementById('admin-email').value.trim().toLowerCase();
+      if (email !== ADMIN_EMAIL) {
+        showAdminError('Only the authorized administrator email can sign in.');
+        return;
+      }
+
+      adminLoginSubmit.disabled = true;
+      adminLoginSubmit.textContent = 'Sending...';
+      try {
+        const { error } = await supabaseClient.auth.signInWithOtp({
+          email,
+          options: {
+            emailRedirectTo: `${window.location.origin}${window.location.pathname}`,
+            shouldCreateUser: false
+          }
+        });
+        if (error) throw error;
+        adminStatus.textContent = `A secure sign-in link has been sent to ${ADMIN_EMAIL}.`;
+      } catch (error) {
+        console.error('Unable to send administrator sign-in link:', error);
+        showAdminError('Could not send the sign-in link. Confirm the administrator was invited and email sign-in is enabled.');
+      } finally {
+        adminLoginSubmit.disabled = false;
+        adminLoginSubmit.textContent = 'Email me a sign-in link';
+      }
+    });
+
+    document.getElementById('admin-signout').addEventListener('click', async () => {
+      const { error } = await supabaseClient.auth.signOut();
+      if (error) {
+        console.error('Unable to sign out administrator:', error);
+        showAdminError('Could not sign out. Please close this window and try again.', adminError);
+      }
+    });
+
+    function resetAdminPostForm() {
+      adminForm.reset();
+      document.getElementById('admin-post-id').value = '';
+      document.getElementById('admin-post-recognition').value = 'Portfolio Feature';
+      document.getElementById('admin-post-medium').value = 'Documentary Photography';
+      document.getElementById('admin-form-heading').textContent = 'Publish new work';
+      document.getElementById('admin-photo-required').textContent = '(required)';
+      adminSubmit.textContent = 'Publish work';
+      document.getElementById('admin-cancel').classList.add('hidden');
+    }
+
+    async function optimizeUploadedImage(file) {
+      if (!file || !file.type.startsWith('image/')) {
+        throw new Error('Choose a valid image file.');
+      }
+      if (file.size > 12 * 1024 * 1024) {
+        throw new Error('Choose an image smaller than 12 MB.');
+      }
+
+      const objectUrl = URL.createObjectURL(file);
+      try {
+        const image = new Image();
+        image.src = objectUrl;
+        await image.decode();
+        const scale = Math.min(1, 1400 / Math.max(image.naturalWidth, image.naturalHeight));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+        canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+        const context = canvas.getContext('2d');
+        if (!context) throw new Error('Your browser could not process this image.');
+        context.fillStyle = '#ffffff';
+        context.fillRect(0, 0, canvas.width, canvas.height);
+        context.drawImage(image, 0, 0, canvas.width, canvas.height);
+
+        for (const quality of [0.82, 0.72, 0.62, 0.52]) {
+          const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', quality));
+          if (blob && blob.size <= 650 * 1024) return blob;
+        }
+        throw new Error('This image is too large to upload. Choose a smaller image.');
+      } finally {
+        URL.revokeObjectURL(objectUrl);
+      }
+    }
+
+    adminForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      clearAdminErrors();
+      adminSubmit.disabled = true;
+      adminSubmit.textContent = 'Saving...';
+      let uploadedPath = '';
+      let uploadCompleted = false;
+      let saveCompleted = false;
+      let cleanupWarning = false;
+
+      try {
+        const postId = document.getElementById('admin-post-id').value;
+        const existingPost = adminPosts.find((post) => post.id === postId);
+        const imageFile = adminPostImage.files[0];
+        if (postId && !existingPost) throw new Error('That story is no longer available. Reload the published story list and try again.');
+        if (!postId && !imageFile) throw new Error('Choose a photo for the new work.');
+
+        let imagePath = existingPost ? existingPost.image_path : '';
+        if (imageFile) {
+          const imageBlob = await optimizeUploadedImage(imageFile);
+          uploadedPath = `posts/${crypto.randomUUID()}.jpg`;
+          const { error: uploadError } = await supabaseClient
+            .storage.from('portfolio-images')
+            .upload(uploadedPath, imageBlob, { contentType: 'image/jpeg', upsert: false });
+          if (uploadError) throw uploadError;
+          uploadCompleted = true;
+          imagePath = uploadedPath;
+        }
+
+        const post = {
+          title: document.getElementById('admin-post-title').value.trim(),
+          category: document.getElementById('admin-post-category').value,
+          location: document.getElementById('admin-post-location').value.trim(),
+          recognition: document.getElementById('admin-post-recognition').value.trim(),
+          medium: document.getElementById('admin-post-medium').value.trim(),
+          excerpt: document.getElementById('admin-post-excerpt').value.trim(),
+          synopsis: document.getElementById('admin-post-synopsis').value.trim(),
+          image_path: imagePath
+        };
+        if (!categoryLabels[post.category]) throw new Error('Choose a valid album.');
+
+        const { error: saveError } = postId
+          ? await supabaseClient.from('portfolio_posts').update(post).eq('id', postId).select('id').single()
+          : await supabaseClient.from('portfolio_posts').insert(post).select('id').single();
+        if (saveError) throw saveError;
+        saveCompleted = true;
+
+        if (existingPost && uploadedPath && existingPost.image_path) {
+          const { error: removeError } = await supabaseClient
+            .storage.from('portfolio-images')
+            .remove([existingPost.image_path]);
+          if (removeError) {
+            console.error('Story saved, but the replaced image could not be removed:', removeError);
+            cleanupWarning = true;
+          }
+        }
+
+        resetAdminPostForm();
+        try {
+          await Promise.all([renderAdminPosts(), loadPublishedPosts()]);
+        } catch (refreshError) {
+          console.error('Story saved, but the admin list could not be refreshed:', refreshError);
+          cleanupWarning = true;
+        }
+        showToast(cleanupWarning
+          ? 'Story saved, but a refresh or image cleanup failed'
+          : postId ? 'Story updated for all visitors' : 'Story published for all visitors');
+      } catch (error) {
+        if (uploadedPath && uploadCompleted && !saveCompleted) {
+          const { error: cleanupError } = await supabaseClient
+            .storage.from('portfolio-images')
+            .remove([uploadedPath]);
+          if (cleanupError) console.error('Unable to clean up uploaded image after save failure:', cleanupError);
+        }
+        console.error('Unable to save portfolio story:', error);
+        showAdminError(error instanceof Error ? error.message : 'The story could not be saved.', adminError);
+      } finally {
+        adminSubmit.disabled = false;
+        adminSubmit.textContent = document.getElementById('admin-post-id').value ? 'Save changes' : 'Publish work';
+      }
+    });
+
+    loadPublishedPosts();
+
+    document.getElementById('copy-email-btn').addEventListener('click', () => {
+      const email = document.getElementById('studio-email').textContent;
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied: ' + email);
+      } catch (err) {
+        showToast(email);
+      }
+      document.body.removeChild(tempInput);
+    });
+
+    // 6. Commission Inquiry Form
+    const commissionForm = document.getElementById('commission-form');
+    const formConfirmation = document.getElementById('form-confirmation');
+    const confirmationText = document.getElementById('confirmation-text');
+
+    commissionForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('input-name').value.trim();
+      const org = document.getElementById('input-org').value.trim();
+      const type = document.getElementById('input-type').value;
+      confirmationText.textContent = `Thank you, ${name} (${org}). Your ${type} inquiry has been received for Patient Baliana. You will receive a reply shortly.`;
+      commissionForm.classList.add('hidden');
+      formConfirmation.classList.remove('hidden');
+      showToast('Inquiry submitted');
+    });
+
+    document.getElementById('reset-form-btn').addEventListener('click', () => {
+      commissionForm.reset();
+      formConfirmation.classList.add('hidden');
+      commissionForm.classList.remove('hidden');
+    });
+
+    // 7. Scroll Reveal Observer
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
