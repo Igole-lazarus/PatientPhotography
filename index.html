@@ -532,7 +532,7 @@
               <div class="border-t border-charcoalInk/10 pt-4 space-y-2.5">
                 <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-mutedUmber">Direct Studio Email</p>
                 <div class="flex items-center justify-between gap-2 p-3 rounded-2xl bg-alabasterWarm border border-charcoalInk/15">
-                  <span id="studio-email" class="font-mono text-xs font-bold text-charcoalInk truncate">contact@patientbaliana.com</span>
+                  <a id="studio-email" href="mailto:patientbaliana2@gmail.com" class="font-mono text-xs font-bold text-charcoalInk truncate hover:text-terracotta transition-colors">patientbaliana2@gmail.com</a>
                   <button type="button" id="copy-email-btn" class="px-3.5 py-1.5 rounded-full bg-terracotta text-sandstone hover:bg-terracottaDark font-mono text-[11px] font-bold transition-colors shrink-0">
                     Copy Email
                   </button>
@@ -555,14 +555,14 @@
                     <label for="input-name" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
                       Your Name
                     </label>
-                    <input type="text" id="input-name" required placeholder="e.g. Amina Hassan"
+                    <input type="text" id="input-name" required maxlength="100" placeholder="e.g. Amina Hassan"
                       class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm" />
                   </div>
                   <div>
                     <label for="input-org" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
                       Organization / Publication
                     </label>
-                    <input type="text" id="input-org" required placeholder="e.g. Documentary Film / NGO / Press"
+                    <input type="text" id="input-org" required maxlength="120" placeholder="e.g. Documentary Film / NGO / Press"
                       class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm" />
                   </div>
                 </div>
@@ -584,7 +584,7 @@
                   <label for="input-message" class="block font-mono text-[11px] uppercase tracking-wider text-charcoalInk font-bold mb-2">
                     Message &amp; Story Brief
                   </label>
-                  <textarea id="input-message" rows="4" required placeholder="Tell me about the story, location, and timeline..."
+                  <textarea id="input-message" rows="4" required maxlength="3000" placeholder="Tell me about the story, location, and timeline..."
                     class="w-full px-4 py-3 rounded-xl bg-alabasterWarm border border-charcoalInk/15 text-charcoalInk placeholder:text-mutedUmber/50 focus:outline-none focus:border-terracotta transition-colors text-sm resize-none"></textarea>
                 </div>
 
@@ -598,13 +598,13 @@
               <div id="form-confirmation" class="hidden rounded-2xl bg-forestEmerald text-sandstone p-7 space-y-3">
                 <div class="flex items-center gap-2.5 text-ochre font-mono text-xs font-bold uppercase tracking-wider">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z" />
                   </svg>
-                  <span>Inquiry Sent Successfully</span>
+                  <span>Email Draft Ready</span>
                 </div>
                 <p id="confirmation-text" class="text-sm sm:text-base text-sandstone/90 leading-relaxed"></p>
                 <button type="button" id="reset-form-btn" class="font-mono text-xs text-ochre underline hover:text-sandstone transition-colors">
-                  Send another inquiry
+                  Edit inquiry
                 </button>
               </div>
             </div>
@@ -1227,6 +1227,7 @@
     }
 
     const ADMIN_EMAIL = 'patientbaliana2@gmail.com';
+    const CONTACT_EMAIL = ADMIN_EMAIL;
     const adminModal = document.getElementById('admin-modal');
     const adminLoginForm = document.getElementById('admin-login-form');
     const adminLoginError = document.getElementById('admin-error-login');
@@ -1580,10 +1581,22 @@
       const name = document.getElementById('input-name').value.trim();
       const org = document.getElementById('input-org').value.trim();
       const type = document.getElementById('input-type').value;
-      confirmationText.textContent = `Thank you, ${name} (${org}). Your ${type} inquiry has been received for Patient Baliana. You will receive a reply shortly.`;
+      const message = document.getElementById('input-message').value.trim();
+      const subject = `Project inquiry: ${type}`;
+      const body = [
+        `Name: ${name}`,
+        `Organization / Publication: ${org}`,
+        `Project type: ${type}`,
+        '',
+        'Message & Story Brief:',
+        message
+      ].join('\n');
+      const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      confirmationText.textContent = `Your email app should open with this inquiry addressed to ${CONTACT_EMAIL}. Review and send it there. If it does not open, email ${CONTACT_EMAIL} directly.`;
       commissionForm.classList.add('hidden');
       formConfirmation.classList.remove('hidden');
-      showToast('Inquiry submitted');
+      window.location.href = mailtoUrl;
+      showToast('Opening your email app');
     });
 
     document.getElementById('reset-form-btn').addEventListener('click', () => {
